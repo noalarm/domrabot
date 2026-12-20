@@ -18,11 +18,11 @@ int teacher_ask(struct Teacher *self, struct Student *s) {
 }
 
 struct Teacher *create_teacher(void) {
-    struct Teacher *t = (struct Teacher *)malloc(sizeof(struct Teacher));
+    struct Teacher *t = malloc(sizeof(struct Teacher));
 
-    t->strictness = 2;
+    t->strictness = DEF_T_STRICK;
     t->mood = (int *)malloc(sizeof(int));
-    *(t->mood) = 5;
+    *(t->mood) = DEF_T_MOOD;
 
     t->ask = teacher_ask;
 
