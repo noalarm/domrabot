@@ -3,6 +3,9 @@
 
 #include "student.h"
 
+#define DEF_T_STRICK 2 
+#define DEF_T_MOOD 5
+
 struct Teacher {
     int strictness;
     int *mood;
