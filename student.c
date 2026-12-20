@@ -18,11 +18,11 @@ void student_rest(struct Student *self, double add) {
 }
 
 struct Student *create_student(struct Book *b) {
-    struct Student *s = (struct Student *)malloc(sizeof(struct Student));
+    struct Student *s = malloc(sizeof(struct Student));
 
-    s->knowledge = 0;
-    s->energy = (double *)malloc(sizeof(double));
-    *(s->energy) = 10.0;
+    s->knowledge = DEF_ST_KNGE;
+    s->energy = malloc(sizeof(double));
+    *(s->energy) = DEF_ST_EN;
     s->book = b;
 
     s->study = student_study;
