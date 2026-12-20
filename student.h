@@ -3,6 +3,9 @@
 
 #include "book.h"
 
+#define DEF_ST_KNGE 0
+#define DEF_ST_EN 10.0
+
 struct Student {
     int knowledge;
     double *energy;

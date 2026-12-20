@@ -1,6 +1,9 @@
 #ifndef BOOK_H
 #define BOOK_H
 
+#define DEF_B_PAGES 200
+#define DEF_B_COND 100
+
 struct Book {
     int pages;
     int *condition;
