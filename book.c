@@ -13,10 +13,10 @@ void book_read(struct Book *self, int pages) {
 }
 
 struct Book *create_book(void) {
-    struct Book *b = (struct Book *)malloc(sizeof(struct Book));
+    struct Book *b = malloc(sizeof(struct Book));
 
     b->pages = 200;
-    b->condition = (int *)malloc(sizeof(int));
+    b->condition = malloc(sizeof(int));
     *(b->condition) = 100;
 
     b->get_pages = book_get_pages;
